@@ -1,0 +1,38 @@
+2026.04.25 01:33:01 INFO  Started: Metals version 1.6.7 in folders 'E:\DEV\SuperNoVA' for client Visual Studio Code 1.107.1.
+2026.04.25 01:33:01 INFO  Memory monitor started
+2026.04.25 01:33:03 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.25 01:33:10 INFO  Shutting down server
+2026.04.25 01:33:10 INFO  Memory monitor stopped
+2026.04.25 01:33:10 INFO  shutting down Metals
+2026.04.25 01:33:10 INFO  Exiting server
+2026.04.25 13:25:39 INFO  Started: Metals version 1.6.7 in folders 'E:\DEV\SuperNoVA' for client Visual Studio Code 1.107.1.
+2026.04.25 13:25:39 INFO  Memory monitor started
+2026.04.25 13:25:41 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.25 13:25:50 INFO  Shutting down server
+2026.04.25 13:25:50 INFO  Memory monitor stopped
+2026.04.25 13:25:50 INFO  shutting down Metals
+2026.04.25 13:25:50 INFO  Exiting server
+2026.04.25 13:27:41 INFO  Started: Metals version 1.6.7 in folders 'E:\DEV\SuperNoVA' for client Visual Studio Code 1.107.1.
+2026.04.25 13:27:41 INFO  Memory monitor started
+2026.04.25 13:27:42 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.25 13:27:42 INFO  skipping build import with status 'Dismissed'
+2026.04.25 13:27:43 INFO  Shutting down server
+2026.04.25 13:27:43 INFO  Memory monitor stopped
+2026.04.25 13:27:43 INFO  shutting down Metals
+2026.04.25 13:27:43 INFO  Exiting server
+2026.04.27 10:37:06 INFO  Started: Metals version 1.6.7 in folders 'E:\DEV\SuperNoVA' for client Visual Studio Code 1.107.1.
+2026.04.27 10:37:06 INFO  Memory monitor started
+2026.04.27 10:37:08 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.27 10:37:09 INFO  skipping build import with status 'Dismissed'
+2026.04.27 10:37:39 INFO  Shutting down server
+2026.04.27 10:37:39 INFO  Memory monitor stopped
+2026.04.27 10:37:39 INFO  shutting down Metals
+2026.04.27 10:37:39 INFO  Exiting server
+2026.04.27 10:37:53 INFO  Started: Metals version 1.6.7 in folders 'E:\DEV\SuperNoVA' for client Visual Studio Code 1.107.1.
+2026.04.27 10:37:53 INFO  Memory monitor started
+2026.04.27 10:37:55 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.
+2026.04.27 10:37:55 INFO  skipping build import with status 'Dismissed'
+2026.04.27 10:38:21 INFO  Shutting down server
+2026.04.27 10:38:21 INFO  Memory monitor stopped
+2026.04.27 10:38:21 INFO  shutting down Metals
+2026.04.27 10:38:21 INFO  Exiting server
